@@ -8,7 +8,7 @@ Funkraum is an iCUE widget for the CORSAIR XENEON EDGE. It shows your Discord vo
 
 ## 1. Install the Connector
 
-1. Download **[FunkraumConnector-1.0.zip](https://github.com/FurVisionary/public-downloads/raw/main/FunkraumConnector-1.0.zip)** and unzip it anywhere.
+1. Download **[FunkraumConnector-1.0.zip](https://github.com/Nextvisionary/public-downloads/raw/main/FunkraumConnector-1.0.zip)** and unzip it anywhere.
 2. Double-click **Install.cmd**. No admin rights needed.
 3. The Connector now runs invisibly and starts with Windows. A folder opens when it is done.
 
@@ -72,7 +72,7 @@ Funkraum ist ein iCUE-Widget für den CORSAIR XENEON EDGE. Es zeigt deine Discor
 
 ## 1. Connector installieren
 
-1. **[FunkraumConnector-1.0.zip](https://github.com/FurVisionary/public-downloads/raw/main/FunkraumConnector-1.0.zip)** herunterladen und irgendwo entpacken.
+1. **[FunkraumConnector-1.0.zip](https://github.com/Nextvisionary/public-downloads/raw/main/FunkraumConnector-1.0.zip)** herunterladen und irgendwo entpacken.
 2. **Install.cmd** doppelklicken. Keine Admin-Rechte nötig.
 3. Der Connector läuft jetzt unsichtbar und startet mit Windows. Am Ende öffnet sich ein Ordner.
 
